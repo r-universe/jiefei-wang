@@ -5,9 +5,6 @@
 [submodule "DockerParallel"]
 	path = DockerParallel
 	url = https://github.com/jiefei-wang/dockerparallel
-[submodule "EZFragility"]
-	path = EZFragility
-	url = https://github.com/jiefei-wang/ezfragility
 [submodule "Epoch"]
 	path = Epoch
 	url = https://github.com/jiefei-wang/epoch
